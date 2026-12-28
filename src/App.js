@@ -372,7 +372,11 @@ const App = () => {
       }, null, "+=0.1")
       .fromTo(mainContentRef.current,
         { scale: 1.05, opacity: 0 },
-        { scale: 1, opacity: 1, duration: 2, ease: "power2.out" }
+        {
+          scale: 1, opacity: 1, duration: 2, ease: "power2.out", clearProps: "transform",
+          // Les positions ont été mesurées pendant le zoom : on les recalcule à l'échelle 1
+          onComplete: () => ScrollTrigger.refresh(),
+        }
       )
       .to(flashRef.current, {
         opacity: 0, duration: 1.5, ease: "power1.inOut"
@@ -415,9 +419,9 @@ const App = () => {
         <div className="ouverture-wrapper" onClick={handleStartTransition}>
           <div
             className={`ouverture-poster ${hasStarted ? 'hidden' : ''}`}
-            style={{ backgroundImage: "url('/poster-bleu.jpg')" }}
+            style={{ backgroundImage: "url('/poster-bleu.jpg?v=2')" }}
           />
-          <video ref={videoRef} className="ouverture-video" playsInline src="/ouverture-bleu.mp4" />
+          <video ref={videoRef} className="ouverture-video" playsInline src="/ouverture-bleu.mp4?v=2" />
         </div>
       )}
 
