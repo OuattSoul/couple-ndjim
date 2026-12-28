@@ -419,9 +419,9 @@ const App = () => {
         <div className="ouverture-wrapper" onClick={handleStartTransition}>
           <div
             className={`ouverture-poster ${hasStarted ? 'hidden' : ''}`}
-            style={{ backgroundImage: "url('/poster-bleu.jpg?v=2')" }}
+            style={{ backgroundImage: "url('/poster-bleu.jpg?v=3')" }}
           />
-          <video ref={videoRef} className="ouverture-video" playsInline src="/ouverture-bleu.mp4?v=2" />
+          <video ref={videoRef} className="ouverture-video" playsInline src="/ouverture-bleu.mp4?v=3" />
         </div>
       )}
 
@@ -432,7 +432,7 @@ const App = () => {
         <header ref={heroRef} className="hero" style={{ backgroundImage: `url('/background-picture.png')` }}>
           <div className="hero-content">
             <img ref={heroBismillahRef} src={bismillah} alt="Bismillah errahman errahim" className="hero-bismillah anim-hero" />
-            <h1 ref={heroTitleRef} className="hero-title anim-hero">Njim & Aïssatou</h1>
+            <h1 ref={heroTitleRef} className="hero-title anim-hero">Adama & Aïssatou</h1>
             <div ref={heroDividerRef} className="hero-divider anim-hero">
               <div className="hero-line"></div>
               <Heart style={{ color: '#A9C8FF', fill: 'rgba(169,200,255,0.2)' }} size={20} strokeWidth={1} />
