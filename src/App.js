@@ -2,8 +2,8 @@ import React, { useState, useRef, useEffect, useCallback } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Heart, Navigation, Volume2, VolumeX } from 'lucide-react';
-import bismillah from './assets/bismillah.png';
-import fleur from './assets/fleur.jpg';
+import bismillah from './assets/bismillah-blanc.png';
+import fleur from './assets/alliances-bleu.png';
 import './App.css';
 
 if (typeof window !== 'undefined') {
@@ -38,7 +38,7 @@ const CountdownUnit = ({ value, label }) => {
           position: 'absolute', top: '50%', left: '50%',
           transform: 'translate(-50%, -50%)',
           width: '80px', height: '80px', borderRadius: '50%',
-          background: 'radial-gradient(circle, rgba(93,18,43,0.08) 0%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(169,200,255,0.12) 0%, transparent 70%)',
           zIndex: 1,
         }} />
       </div>
@@ -88,12 +88,12 @@ const App = () => {
   const countdownCardRef = useRef(null);
   const footerRef = useRef(null);
 
-  const targetDate = '2026-12-19';
+  const targetDate = '2027-01-10';
 
   useEffect(() => {
     const calculate = () => {
       const now = new Date();
-      const target = new Date(targetDate + 'T19:00:00');
+      const target = new Date(targetDate + 'T09:00:00');
       const diff = target - now;
       if (diff <= 0) {
         setTimeLeft({ days: 0, hours: 0, minutes: 0, seconds: 0 });
@@ -367,7 +367,7 @@ const App = () => {
 
         if (audioRef.current) {
           audioRef.current.volume = 0.4;
-          audioRef.current.play().catch(() => {});
+          audioRef.current.play().catch(() => { });
         }
       }, null, "+=0.1")
       .fromTo(mainContentRef.current,
@@ -391,7 +391,7 @@ const App = () => {
 
       <div ref={flashRef} className="flash-overlay" />
       <audio ref={audioRef} loop preload="auto">
-        <source src="/music.mp3" type="audio/mpeg" />
+        <source src="/Maher Zain - For The Rest Of My Life.mp4" type="audio/mpeg" />
       </audio>
 
       {/* Bouton Mute/Unmute — indépendant */}
@@ -415,9 +415,9 @@ const App = () => {
         <div className="ouverture-wrapper" onClick={handleStartTransition}>
           <div
             className={`ouverture-poster ${hasStarted ? 'hidden' : ''}`}
-            style={{ backgroundImage: "url('/poster.jpg')" }}
+            style={{ backgroundImage: "url('/poster-bleu.jpg')" }}
           />
-          <video ref={videoRef} className="ouverture-video" playsInline src="/ouverture.mp4" />
+          <video ref={videoRef} className="ouverture-video" playsInline src="/ouverture-bleu.mp4" />
         </div>
       )}
 
@@ -425,21 +425,21 @@ const App = () => {
       <main ref={mainContentRef} className={`main-content ${!isOpen ? 'hidden' : ''}`}>
 
         {/* ════════════ HERO ════════════ */}
-        <header ref={heroRef} className="hero" style={{ backgroundImage: `url('/bg.jpg')` }}>
+        <header ref={heroRef} className="hero" style={{ backgroundImage: `url('/background-picture.png')` }}>
           <div className="hero-content">
             <img ref={heroBismillahRef} src={bismillah} alt="Bismillah errahman errahim" className="hero-bismillah anim-hero" />
             <h1 ref={heroTitleRef} className="hero-title anim-hero">Njim & Aïssatou</h1>
             <div ref={heroDividerRef} className="hero-divider anim-hero">
               <div className="hero-line"></div>
-              <Heart style={{ color: '#5D122B', fill: 'rgba(93,18,43,0.1)' }} size={20} strokeWidth={1} />
+              <Heart style={{ color: '#A9C8FF', fill: 'rgba(169,200,255,0.2)' }} size={20} strokeWidth={1} />
               <div className="hero-line"></div>
             </div>
             <p ref={heroSubtitleRef} className="hero-subtitle anim-hero">
               Ont la joie de vous inviter <br /> à célébrer leur union
             </p>
             <div ref={heroDateBlockRef} className="anim-hero">
-              <p className="hero-day">Le Vendredi</p>
-              <p className="hero-date">19 DECEMBRE 2026</p>
+              <p className="hero-day">Le Dimanche</p>
+              <p className="hero-date">10 JANVIER 2027</p>
               <p className="hero-time">À 9h</p>
             </div>
           </div>
@@ -459,7 +459,7 @@ const App = () => {
             <div ref={invitationOrnamentTopRef} className="invitation-ornament top">
               <div className="gold-line-right"></div>
               <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                <path d="M9 1 L10.2 6.8 L16 9 L10.2 11.2 L9 17 L7.8 11.2 L2 9 L7.8 6.8 Z" fill="#C9A84C" opacity="0.8" />
+                <path d="M9 1 L10.2 6.8 L16 9 L10.2 11.2 L9 17 L7.8 11.2 L2 9 L7.8 6.8 Z" fill="#A9C8FF" opacity="0.8" />
               </svg>
               <div className="gold-line-left"></div>
             </div>
@@ -483,7 +483,7 @@ const App = () => {
         </section>
 
         {/* ════════════ LE LIEU ════════════ */}
-        <section ref={lieuRef} className="lieu" style={{ backgroundColor: '#f5eee7' }}>
+        <section ref={lieuRef} className="lieu" style={{ backgroundColor: 'var(--fond-clair)' }}>
           <div className="lieu-border top"></div>
           <div className="lieu-border bottom"></div>
 
@@ -498,14 +498,14 @@ const App = () => {
             </div>
 
             <div className="lieu-name">
-              <p className="lieu-name-text">Salle Les Roses d'Or</p>
+              <p className="lieu-name-text">Cours familiale à Marcory Résidentiel</p>
             </div>
 
             <div className="gold-separator"></div>
 
             <div className="lieu-datetime">
               <p className="lieu-datetime-text">
-                14 Août 2026
+                10 Janvier 2027
                 <span className="lieu-datetime-dot">·</span>
                 <span className="lieu-datetime-time">9:00</span>
               </p>
@@ -514,14 +514,14 @@ const App = () => {
             <div className="gold-separator thin"></div>
 
             <div className="lieu-address">
-              <p className="lieu-city">Sidi Abdellah</p>
+              <p className="lieu-city">Marcory Résidentiel</p>
               <p className="lieu-country">Abidjan, Marcory</p>
             </div>
 
             <div className="lieu-map-wrapper">
               <iframe
                 title="Location map"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3200.4768161485554!2d3.2004443000000005!3d36.6630351!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128e5167467f0db5%3A0x537d4ca9ec64ca95!2sSalle%20Des%20F%C3%AAt%C3%A9s%20les%20Roses!5e0!3m2!1sfr!2sdz!4v1774821325659!5m2!1sfr!2sdz"
+                src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d883.2487611277983!2d-3.9912517!3d5.3125783!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sfr!2sci!4v1798382717870!5m2!1sfr!2sci"
                 width="100%" height="100%"
                 className="lieu-map"
                 allowFullScreen loading="lazy"
@@ -529,7 +529,7 @@ const App = () => {
             </div>
 
             <div className="lieu-btn-wrapper">
-              <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" className="lieu-btn">
+              <a href="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d883.2487611277983!2d-3.9912517!3d5.3125783!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sfr!2sci!4v1798382717870!5m2!1sfr!2sci" target="_blank" rel="noopener noreferrer" className="lieu-btn">
                 <Navigation size={14} />
                 Ouvrir l'itinéraire
               </a>
