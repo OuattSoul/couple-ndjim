@@ -575,7 +575,7 @@ const App = () => {
             <div className="footer-divider"></div>
             <span className="footer-credit">Made with love by </span>
             <a
-              href="https://www.facebook.com/souleymane-ouattara"
+              href="https://www.facebook.com/lilakon.marco"
               target="_blank"
               rel="noopener noreferrer"
               className="footer-link"
