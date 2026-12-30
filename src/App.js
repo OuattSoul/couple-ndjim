@@ -502,7 +502,7 @@ const App = () => {
             </div>
 
             <div className="lieu-name">
-              <p className="lieu-name-text">Cours familiale à Marcory Résidentiel</p>
+              <p className="lieu-name-text">Grande mosquée de Vridi</p>
             </div>
 
             <div className="gold-separator"></div>
@@ -518,14 +518,14 @@ const App = () => {
             <div className="gold-separator thin"></div>
 
             <div className="lieu-address">
-              <p className="lieu-city">Marcory Résidentiel</p>
-              <p className="lieu-country">Abidjan, Marcory</p>
+              <p className="lieu-city">Lieu de réception</p>
+              <p className="lieu-country">Koumassi Remblais non de l'école EPV LES MIRABELLES</p>
             </div>
 
             <div className="lieu-map-wrapper">
               <iframe
                 title="Location map"
-                src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d883.2487611277983!2d-3.9912517!3d5.3125783!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sfr!2sci!4v1798382717870!5m2!1sfr!2sci"
+                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d496.5976228794263!2d-3.9698554800154544!3d5.296836846395074!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sfr!2sci!4v1798638209573!5m2!1sfr!2sci"
                 width="100%" height="100%"
                 className="lieu-map"
                 allowFullScreen loading="lazy"
@@ -533,7 +533,7 @@ const App = () => {
             </div>
 
             <div className="lieu-btn-wrapper">
-              <a href="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d883.2487611277983!2d-3.9912517!3d5.3125783!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sfr!2sci!4v1798382717870!5m2!1sfr!2sci" target="_blank" rel="noopener noreferrer" className="lieu-btn">
+              <a href="https://maps.app.goo.gl/bw3BtRxmcZKt33hr7" target="_blank" rel="noopener noreferrer" className="lieu-btn">
                 <Navigation size={14} />
                 Ouvrir l'itinéraire
               </a>
