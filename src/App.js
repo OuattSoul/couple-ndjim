@@ -519,7 +519,7 @@ const App = () => {
 
             <div className="lieu-address">
               <p className="lieu-city">Lieu de réception</p>
-              <p className="lieu-country">Koumassi Remblais non de l'école EPV LES MIRABELLES</p>
+              <p className="lieu-country">Koumassi Remblais derrière l'école EPV LES MIRABELLES</p>
             </div>
 
             <div className="lieu-map-wrapper">
