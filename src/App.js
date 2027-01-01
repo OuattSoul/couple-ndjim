@@ -505,6 +505,22 @@ const App = () => {
               <p className="lieu-name-text">Grande mosquée de Vridi Cité (non de la Gendarmerie de Vridi Cité)</p>
             </div>
 
+            <div className="lieu-map-wrapper">
+              <iframe
+                title="Location map"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15891.929472453085!2d-3.9884584906944145!3d5.265416716964587!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc1e932b0e3f629%3A0x910da28e77b7647b!2sGrande%20Mosqu%C3%A9e%20de%20Vridi-Cit%C3%A9!5e0!3m2!1sfr!2sci!4v1798821506978!5m2!1sfr!2sci"
+                width="100%" height="100%"
+                className="lieu-map"
+                allowFullScreen loading="lazy"
+              />
+            </div>
+            <div className="lieu-btn-wrapper">
+              <a href="https://maps.app.goo.gl/RGV7HeHtfQDEGnWp8" target="_blank" rel="noopener noreferrer" className="lieu-btn">
+                <Navigation size={14} />
+                Itinéraire de la mosquée
+              </a>
+            </div>
+
             <div className="gold-separator"></div>
 
             <div className="lieu-datetime">
@@ -535,7 +551,7 @@ const App = () => {
             <div className="lieu-btn-wrapper">
               <a href="https://maps.app.goo.gl/bw3BtRxmcZKt33hr7" target="_blank" rel="noopener noreferrer" className="lieu-btn">
                 <Navigation size={14} />
-                Ouvrir l'itinéraire
+                Itinéraire de la réception
               </a>
             </div>
           </div>
