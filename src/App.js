@@ -502,7 +502,7 @@ const App = () => {
             </div>
 
             <div className="lieu-name">
-              <p className="lieu-name-text">Grande mosquée de Vridi</p>
+              <p className="lieu-name-text">Grande mosquée de Vridi Cité (non de la Gendarmerie de Vridi Cité)</p>
             </div>
 
             <div className="gold-separator"></div>
